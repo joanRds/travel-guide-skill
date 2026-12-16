@@ -15,6 +15,18 @@ for dir in skills/*/; do
   [ "$fail" -eq 0 ] && echo "✓ $name"
 done
 
+# Every references/ file linked from SKILL.md must exist.
+for dir in skills/*/; do
+  for ref in $(grep -o 'references/[A-Za-z0-9._-]*\.md' "${dir}SKILL.md" | sort -u); do
+    if [ ! -f "${dir}${ref}" ]; then echo "✗ $(basename "$dir"): linked file $ref is missing"; fail=1; fi
+  done
+done
+
+# The author's personal tastes must not leak into the skill itself.
+if grep -rniE 'sunset|sunrise|supermarket|hostel' skills; then
+  echo "✗ skills contain a hard-coded personal taste (sunset, supermarket, hostel)"; fail=1
+fi
+
 # Examples must not contain real emails or links to personal documents.
 if grep -rEn '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}' examples; then
   echo "✗ examples contain something that looks like an email address"; fail=1

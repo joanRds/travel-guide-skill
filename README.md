@@ -61,13 +61,13 @@ A full fictional sheet is in [`examples/destination-sheet-example.md`](examples/
 
 ## Install
 
-The skill lives in [`skills/travel-guide-polarsteps/`](skills/travel-guide-polarsteps/SKILL.md).
+The skill lives in [`skills/travel-guide/`](skills/travel-guide/SKILL.md).
 
 ### In Claude (web and desktop)
 
-1. **Get the ZIP.** Either build it with `./scripts/package.sh` (it creates `dist/travel-guide-polarsteps.zip`), or zip the `skills/travel-guide-polarsteps` folder yourself. The ZIP must contain the folder `travel-guide-polarsteps` with `SKILL.md` inside:
+1. **Get the ZIP.** Either build it with `./scripts/package.sh` (it creates `dist/travel-guide.zip`), or zip the `skills/travel-guide` folder yourself. The ZIP must contain the folder `travel-guide` with `SKILL.md` inside:
    ```bash
-   cd skills && zip -r travel-guide-polarsteps.zip travel-guide-polarsteps
+   cd skills && zip -r travel-guide.zip travel-guide
    ```
 2. **Upload it in Claude.** According to the [official skills help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude): click **Plugins** in the sidebar (or go to claude.ai/plugins), click **Add**, then **Upload plugin**, and choose your ZIP. If your sidebar still shows **Customize**, go to **Customize → Skills**, click **+**, then **+ Create skill**, then **Upload a skill**.
 3. **Enable code execution and file creation** in Settings → Capabilities. Skills need it. On Team and Enterprise plans an administrator may need to enable skills.
@@ -79,7 +79,7 @@ Menu names change from time to time. If something looks different, check the [of
 Copy the skill folder, restart Claude Code, then run `/skills` to check it is listed:
 
 ```bash
-cp -R skills/travel-guide-polarsteps ~/.claude/skills/
+cp -R skills/travel-guide ~/.claude/skills/
 ```
 
 Then just chat: *"Use the travel guide skill to plan a weekend away."*
@@ -145,8 +145,11 @@ The archive contains a `user_data` folder with a `trip` folder (one folder per t
 ```text
 .
 ├── skills/
-│   └── travel-guide-polarsteps/
-│       └── SKILL.md              # the skill itself
+│   └── travel-guide/
+│       ├── SKILL.md              # the skill itself (short overview)
+│       └── references/           # intake, sheet format, no-connector fallback
+├── evals/
+│   └── scenarios.md              # behavior checks to run after a change
 ├── examples/
 │   ├── destination-sheet-example.md
 │   └── profile-example.md        # fictional examples

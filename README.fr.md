@@ -61,13 +61,13 @@ Une fiche fictive complète est disponible dans [`examples/destination-sheet-exa
 
 ## Installation
 
-Le skill se trouve dans [`skills/travel-guide-polarsteps/`](skills/travel-guide-polarsteps/SKILL.md).
+Le skill se trouve dans [`skills/travel-guide/`](skills/travel-guide/SKILL.md).
 
 ### Dans Claude (web et application de bureau)
 
-1. **Obtenez le ZIP.** Soit en lançant `./scripts/package.sh` (il crée `dist/travel-guide-polarsteps.zip`), soit en compressant vous-même le dossier `skills/travel-guide-polarsteps`. Le ZIP doit contenir le dossier `travel-guide-polarsteps` avec `SKILL.md` à l'intérieur :
+1. **Obtenez le ZIP.** Soit en lançant `./scripts/package.sh` (il crée `dist/travel-guide.zip`), soit en compressant vous-même le dossier `skills/travel-guide`. Le ZIP doit contenir le dossier `travel-guide` avec `SKILL.md` à l'intérieur :
    ```bash
-   cd skills && zip -r travel-guide-polarsteps.zip travel-guide-polarsteps
+   cd skills && zip -r travel-guide.zip travel-guide
    ```
 2. **Envoyez-le dans Claude.** Selon la [page d'aide officielle sur les skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) : cliquez sur **Plugins** dans la barre latérale (ou allez sur claude.ai/plugins), cliquez sur **Add**, puis **Upload plugin**, et choisissez votre ZIP. Si votre barre latérale affiche encore **Customize**, allez dans **Customize → Skills**, cliquez sur **+**, puis **+ Create skill**, puis **Upload a skill**.
 3. **Activez l'exécution de code et la création de fichiers** dans Settings → Capabilities. Les skills en ont besoin. Sur les offres Team et Enterprise, un administrateur peut devoir activer les skills.
@@ -79,7 +79,7 @@ Les noms de menus changent de temps en temps. Si l'affichage est différent, con
 Copiez le dossier du skill, relancez Claude Code, puis tapez `/skills` pour vérifier qu'il apparaît :
 
 ```bash
-cp -R skills/travel-guide-polarsteps ~/.claude/skills/
+cp -R skills/travel-guide ~/.claude/skills/
 ```
 
 Ensuite, discutez simplement : *« Utilise le skill guide de voyage pour préparer un week-end. »*
@@ -145,8 +145,11 @@ L'archive contient un dossier `user_data` avec un dossier `trip` (un dossier par
 ```text
 .
 ├── skills/
-│   └── travel-guide-polarsteps/
-│       └── SKILL.md              # le skill lui-même
+│   └── travel-guide/
+│       ├── SKILL.md              # le skill lui-même (vue d'ensemble courte)
+│       └── references/           # questionnaire, format de fiche, repli sans connecteurs
+├── evals/
+│   └── scenarios.md              # vérifications de comportement après un changement
 ├── examples/
 │   ├── destination-sheet-example.md
 │   └── profile-example.md        # exemples fictifs
