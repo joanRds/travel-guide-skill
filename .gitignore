@@ -1,0 +1,19 @@
+# --- Personal data: NEVER commit a Polarsteps export or any personal trip data ---
+*.zip
+user_data/
+polarsteps*/
+trip/
+user/
+*.heic
+*.HEIC
+*.mov
+*.mp4
+
+# --- Build output ---
+dist/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
