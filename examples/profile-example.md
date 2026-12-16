@@ -22,8 +22,7 @@ This is what the skill saves after the questionnaire. Everything here is invente
 - Already visited (avoid): Lorenzburg, Port Sainte-Aube, Kalmar Bay.
 
 ## Rituals (in every trip)
-- One local supermarket visit to taste snacks.
-- One sunrise or sunset viewpoint.
+- One local bakery stop to taste a regional pastry.
 - Activities and tours checked on GetYourGuide.
 
 ## Hard rules

@@ -36,7 +36,7 @@ Pas besoin d'être technique : si vous savez envoyer un fichier à Claude et cli
 - **Propose environ trois destinations à la fois** qui correspondent à vos goûts, en évitant celles que vous connaissez déjà.
 - **Vérifie que des vols directs existent bien** les jours où vous pouvez partir (si un connecteur de vols est branché).
 - **Respecte votre rythme :** durée du séjour, jours de départ et de retour autorisés, jours de congé, jours fériés.
-- **Rédige une fiche par destination** en « package à la carte » : quartiers à explorer, durées, coûts, un spot de coucher de soleil, un supermarché local pour goûter des snacks, repas, transports, activités et budget total. Pas de planning minute par minute.
+- **Rédige une fiche par destination** en « package à la carte » : quartiers à explorer, durées, coûts, vos rituels personnels (uniquement ceux que vous indiquez), repas, transports, activités et budget total. Pas de planning minute par minute.
 - **Donne l'hébergement uniquement sous forme de fourchette de prix**, jamais un hôtel précis sauf si vous le demandez.
 - **Sépare ce qui est confirmé de ce qui est estimé**, à chaque fois.
 
@@ -55,7 +55,7 @@ Ce que vous y gagnez : des heures de comparaison de vols, de calendriers et d'ar
 >
 > **Vous :** Brevka me plaît. Fais la fiche.
 >
-> **Claude :** C'est fait. La fiche regroupe les choses par quartier (vieille ville, bord de rivière, collines), avec durées, coûts, un point de vue pour le coucher de soleil, le supermarché local et les snacks à goûter, les activités, une fourchette d'hébergement pour deux et un budget total où le confirmé et l'estimé sont bien distingués.
+> **Claude :** C'est fait. La fiche regroupe les choses par quartier (vieille ville, bord de rivière, collines), avec durées, coûts, vos rituels personnels, les activités, une fourchette d'hébergement pour deux et un budget total où le confirmé et l'estimé sont bien distingués.
 
 Une fiche fictive complète est disponible dans [`examples/destination-sheet-example.md`](examples/destination-sheet-example.md) (en anglais).
 
@@ -110,7 +110,7 @@ Lancez une conversation et dites que vous voulez utiliser le guide de voyage. Cl
 - Les jours fériés qui vous concernent (et ceux de votre partenaire s'ils diffèrent)
 - Budget vols et hébergement, et avec qui vous voyagez
 - Vos goûts (patrimoine, vieilles villes, nature, cuisine, plages...) et les lieux déjà visités
-- Vos rituels à inclure (par exemple un spot de coucher de soleil ou un supermarché local)
+- Vos rituels à inclure (facultatif, uniquement ce que vous faites vraiment)
 - Vos règles strictes (par exemple pas d'auberge de jeunesse)
 
 Répondez avec vos mots. Claude enregistre le profil pour ne plus reposer les questions. Voir [`examples/profile-example.md`](examples/profile-example.md) pour un exemple de profil (en anglais).

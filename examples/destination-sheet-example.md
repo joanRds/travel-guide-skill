@@ -21,12 +21,8 @@
 - Castle ruins and garden: 2 h, about 10 EUR
 - Gentle riverside trail: 1.5 h, free
 
-## Sunset spot
-- Castle terrace. Sunset around 19:35 on the example dates.
-
-## Local supermarket and snacks
-- Chain: "Marché Brevka" (open Monday to Saturday, closed Sunday).
-- To taste: smoked cheese, honey biscuits, a regional soda.
+## Personal rituals (only those in this traveler's profile)
+- Local bakery stop: "Boulangerie Brevka" near the cathedral (open Tuesday to Sunday, closed Monday). Try the honey biscuits.
 
 ## Eating and getting around
 - Typical meal: 12 to 18 EUR per person.

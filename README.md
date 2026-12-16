@@ -36,7 +36,7 @@ You do not need to be technical. If you can upload a file to Claude and click "c
 - **Suggests about three destinations at a time** that match your tastes, and avoids places you already know.
 - **Checks that direct flights really exist** on the days you can travel (when a flights connector is connected).
 - **Respects your rhythm:** trip length, allowed departure and return weekdays, days off, public holidays.
-- **Writes one sheet per destination** in an "à la carte" format: areas to explore, durations, costs, a sunset spot, a local supermarket to taste snacks, meals, transport, activities and a total budget. No minute-by-minute schedule.
+- **Writes one sheet per destination** in an "à la carte" format: areas to explore, durations, costs, your personal rituals (only those you state), meals, transport, activities and a total budget. No minute-by-minute schedule.
 - **Gives accommodation only as a price range**, never a specific hotel unless you ask.
 - **Separates what is confirmed from what is an estimate**, every time.
 
@@ -55,7 +55,7 @@ What you gain: hours of comparing flights, calendars and blog posts done in a co
 >
 > **You:** Brevka sounds good. Make the sheet.
 >
-> **Claude:** Done. The sheet groups things by area (old town, riverside, hills), with durations, costs, a sunset viewpoint, the local supermarket and snacks to try, activities, an accommodation price range for two, and a total budget with confirmed and estimated parts clearly marked.
+> **Claude:** Done. The sheet groups things by area (old town, riverside, hills), with durations, costs, your personal rituals, activities, an accommodation price range for two, and a total budget with confirmed and estimated parts clearly marked.
 
 A full fictional sheet is in [`examples/destination-sheet-example.md`](examples/destination-sheet-example.md).
 
@@ -110,7 +110,7 @@ Start a chat and say you want to use the travel guide. Claude asks everything in
 - Public holidays that apply to you (and your partner's, if different)
 - Budget for flights and accommodation, and who travels
 - Tastes (heritage, old towns, nature, food, beaches...) and places already visited
-- Personal rituals to include (for example a sunset spot or a local supermarket)
+- Personal rituals to include (optional, only what you actually do)
 - Hard rules (for example no hostels)
 
 Answer in your own words. Claude saves the profile so it does not ask again. See [`examples/profile-example.md`](examples/profile-example.md) for what a profile looks like.

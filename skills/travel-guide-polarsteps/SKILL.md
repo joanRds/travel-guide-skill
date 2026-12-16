@@ -15,7 +15,7 @@ Ask for what is missing, in one message, never one question at a time:
 - Typical trip length, earliest departure day and latest return day of the week, and how many days off they can take. Ask which public holidays apply to them (region, and their partner's region if different) so you can spot long weekends, but never propose only holiday dates.
 - Budget: flight (round trip, per person) and total accommodation for the stay. Who travels (solo, couple, friends).
 - Tastes: heritage and history, old towns and villages, nature, food, nightlife, beaches, mountains, cities already visited (to avoid).
-- Personal rituals to build into every trip (for example: visit one local supermarket to taste local snacks, a sunrise or sunset viewpoint).
+- Personal rituals to build into every trip, if any. Ask an open question and do not suggest examples: never assume a ritual the traveler has not stated. If they have none, include none.
 - Hard rules (for example: never hostels or shared lodging).
 
 Two ways to learn tastes. Offer both:
@@ -53,8 +53,7 @@ One separate document per destination, containing only that destination. If the 
 Format: an **à la carte package**, never a minute-by-minute plan (planned hours and days stress the traveler). Group things that are close to each other so they chain easily, to pick freely. Include:
 - Flights found (days, times both ways, price) and trip length options, days off needed.
 - Blocks by area with suggested duration and approximate cost for each place.
-- A sunrise or sunset viewpoint with the computed time for the dates.
-- One local supermarket (chain name) and the local snacks to taste. Check opening days (many are closed on Sundays).
+- The traveler's personal rituals from their saved profile, one short block each, adapted to the destination (with practical details such as computed times or opening days when relevant). Add nothing the profile does not mention.
 - Typical meals, local transport (airport to center, apps, cost).
 - Activities and tours with prices and links from GetYourGuide.
 - Accommodation as a price range only (per night and for the stay, for two): hotel or entire place or private room, never hostels or shared lodging. Do not pick a specific hotel unless asked.
